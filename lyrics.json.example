@@ -1,0 +1,47 @@
+{
+  "title": "Say You Won't Let Go",
+  "artist": "James Arthur",
+  "duration": 120,
+  "fps": 30,
+  "audio": "audio/song.mp3",
+  "intro": 3.2,
+  "outro": "Terima kasih sudah menonton",
+  "styles": {
+    "verse": {
+      "size": 66,
+      "accent": "#A9C1FF"
+    },
+    "chorus": {
+      "size": 82,
+      "accent": "#FFD166"
+    }
+  },
+  "lines": [
+    {"start": 4.2,  "end": 8.6,   "style": "verse",  "text": "Selamat datang di video lirik ini"},
+    {"start": 8.6,  "end": 13.0,  "style": "verse",  "text": "Semua dibuat dengan Python"},
+    {"start": 13.0, "end": 17.4,  "style": "verse",  "text": "Teks bergerak mengikuti irama"},
+    {"start": 17.4, "end": 21.8,  "style": "chorus", "text": "Setiap kata menyala"},
+    {"start": 21.8, "end": 26.2,  "style": "chorus", "text": "Warna berubah pada waktunya"},
+    {"start": 26.2, "end": 31.0,  "style": "verse",  "text": "Ganti contoh ini dengan lirikmu"},
+    {"start": 31.0, "end": 35.4,  "style": "verse",  "text": "Atur waktunya satu per satu"},
+    {"start": 35.4, "end": 40.0,  "style": "chorus", "text": "Kinetik, vertikal, tajam"},
+    {"start": 40.0, "end": 44.4,  "style": "verse",  "text": "Resolusi seribu delapan puluh"},
+    {"start": 44.4, "end": 49.0,  "style": "verse",  "text": "Sembilan belas dua puluh piksel"},
+    {"start": 49.0, "end": 53.4,  "style": "chorus", "text": "Siap untuk TikTok dan Reels"},
+    {"start": 53.4, "end": 58.0,  "style": "verse",  "text": "Tanpa aplikasi editing"},
+    {"start": 58.0, "end": 62.4,  "style": "verse",  "text": "Hanya terminal dan kesabaran"},
+    {"start": 62.4, "end": 67.0,  "style": "chorus", "text": "Detak jantung di setiap kata"},
+    {"start": 67.0, "end": 71.4,  "style": "verse",  "text": "Cahaya lembut di latar belakang"},
+    {"start": 71.4, "end": 76.0,  "style": "chorus", "text": "Tulisan besar dan berani"},
+    {"start": 76.0, "end": 80.4,  "style": "verse",  "text": "Kamulah sutradaranya"},
+    {"start": 80.4, "end": 85.0,  "style": "bridge", "text": "Tenang, perlahan, lalu meledak"},
+    {"start": 85.0, "end": 89.4,  "style": "chorus", "text": "Ini contoh, bukan lirik asli"},
+    {"start": 89.4, "end": 94.0,  "style": "verse",  "text": "Isi sendiri lirik lagumu"},
+    {"start": 94.0, "end": 98.4,  "style": "chorus", "text": "Satu menit lagi"},
+    {"start": 98.4, "end": 103.0, "style": "verse",  "text": "Waktu terus berjalan"},
+    {"start": 103.0, "end": 107.4, "style": "chorus", "text": "Akhir dari demo ini"},
+    {"start": 107.4, "end": 112.0, "style": "verse",  "text": "Terima kasih sudah menonton"},
+    {"start": 112.0, "end": 116.5, "style": "chorus", "text": "Sampai jumpa lagi"}
+  ]
+}
+

@@ -1,0 +1,73 @@
+# ============================================================================
+#  NASKAH LIRIK — SATU BARIS = SATU CUE
+# ============================================================================
+#  GANTI baris-baris di bawah dengan lirik lagumu sendiri.
+#  Tanda # chorus / # verse / # bridge mengatur gaya tampilan untuk
+#  baris-baris berikutnya. Baris kosong dan baris berawalan # diabaikan.
+#
+#  Setelah selesai, jalankan:
+#    python make_timing.py --audio audio\song.mp3 --lyrics lyrics.txt --out lyrics.json
+# ============================================================================
+
+# verse
+Selamat datang di video lirik ini
+Semua dibuat dengan Python
+Teks bergerak mengikuti irama
+
+# chorus
+Setiap kata menyala
+Warna berubah pada waktunya
+
+# verse
+Ganti contoh ini dengan lirikmu
+Atur waktunya satu per satu
+
+# chorus
+Kinetik, vertikal, tajam
+
+# verse
+Resolusi seribu delapan puluh
+Sembilan belas dua puluh piksel
+
+# chorus
+Siap untuk TikTok dan Reels
+
+# verse
+Tanpa aplikasi editing
+Hanya terminal dan kesabaran
+
+# chorus
+Detak jantung di setiap kata
+
+# verse
+Cahaya lembut di latar belakang
+
+# chorus
+Tulisan besar dan berani
+
+# verse
+Kamulah sutradaranya
+
+# bridge
+Tenang, perlahan, lalu meledak
+
+# chorus
+Ini contoh, bukan lirik asli
+
+# verse
+Isi sendiri lirik lagumu
+
+# chorus
+Satu menit lagi
+
+# verse
+Waktu terus berjalan
+
+# chorus
+Akhir dari demo ini
+
+# verse
+Terima kasih sudah menonton
+
+# chorus
+Sampai jumpa lagi
